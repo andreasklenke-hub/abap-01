@@ -27,4 +27,4 @@ INITIALIZATION.
 
   WRITE: / 'You entered:'(001), p_cmd.
 
-  PERFORM dbchange(zktcext) USING p_cmd.
+  PERFORM dbchange(zktcext_git) USING p_cmd.
